@@ -1,0 +1,442 @@
+[
+  {
+    "round": "Christmas Chaos",
+    "text": "Popular Christmas meal in Japan?",
+    "options": [
+      "Sushi",
+      "KFC",
+      "Pizza",
+      "Ramen"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Christmas Chaos",
+    "text": "Villain in The Nightmare Before Christmas?",
+    "options": [
+      "Jack Frost",
+      "Grinch",
+      "Oogie Boogie",
+      "Scrooge"
+    ],
+    "correct": 2
+  },
+  {
+    "round": "Christmas Chaos",
+    "text": "Traditional Ukrainian festive decoration?",
+    "options": [
+      "Potato",
+      "Spoon",
+      "Pigeon",
+      "Spider web"
+    ],
+    "correct": 3
+  },
+  {
+    "round": "Christmas Chaos",
+    "text": "Total gifts in Twelve Days of Christmas?",
+    "options": [
+      "78",
+      "144",
+      "364",
+      "365"
+    ],
+    "correct": 2
+  },
+  {
+    "round": "Christmas Chaos",
+    "text": "Where does the Yule Cat originate?",
+    "options": [
+      "Finland",
+      "Iceland",
+      "Norway",
+      "Germany"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Christmas Chaos",
+    "text": "Not an original eight reindeer?",
+    "options": [
+      "Dasher",
+      "Comet",
+      "Cupid",
+      "Rudolph"
+    ],
+    "correct": 3
+  },
+  {
+    "round": "Christmas Chaos",
+    "text": "Traditionally hidden in Christmas pudding?",
+    "options": [
+      "Coin",
+      "Button",
+      "Ring",
+      "Spoon"
+    ],
+    "correct": 0
+  },
+  {
+    "round": "Christmas Chaos",
+    "text": "Home Alone family destination?",
+    "options": [
+      "Rome",
+      "London",
+      "Paris",
+      "Berlin"
+    ],
+    "correct": 2
+  },
+  {
+    "round": "Christmas Chaos",
+    "text": "Which has never had a UK Christmas number one?",
+    "options": [
+      "Mr Blobby",
+      "Bob the Builder",
+      "Mariah Carey",
+      "LadBaby"
+    ],
+    "correct": 2
+  },
+  {
+    "round": "Christmas Chaos",
+    "text": "What do Catalan children hit to receive gifts?",
+    "options": [
+      "Decorated log",
+      "Potato",
+      "Reindeer",
+      "Stocking"
+    ],
+    "correct": 0
+  },
+  {
+    "round": "Festive Fact or Fiction",
+    "text": "Reindeer can see ultraviolet light.",
+    "options": [
+      "Fact",
+      "Fiction"
+    ],
+    "correct": 0
+  },
+  {
+    "round": "Festive Fact or Fiction",
+    "text": "All snowflakes have eight arms.",
+    "options": [
+      "Fact",
+      "Fiction"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Festive Fact or Fiction",
+    "text": "The first artificial Christmas trees in Germany used dyed goose feathers.",
+    "options": [
+      "Fact",
+      "Fiction"
+    ],
+    "correct": 0
+  },
+  {
+    "round": "Festive Fact or Fiction",
+    "text": "Polar bears live naturally in Antarctica.",
+    "options": [
+      "Fact",
+      "Fiction"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Festive Fact or Fiction",
+    "text": "Mistletoe is a parasitic plant.",
+    "options": [
+      "Fact",
+      "Fiction"
+    ],
+    "correct": 0
+  },
+  {
+    "round": "What the Elf Is That?",
+    "text": "Identify this extreme festive close-up.",
+    "options": [
+      "Sugared cranberry",
+      "Frozen strawberry",
+      "Red bauble",
+      "Candy cane"
+    ],
+    "correct": 0,
+    "picture": 0
+  },
+  {
+    "round": "What the Elf Is That?",
+    "text": "Identify this extreme festive close-up.",
+    "options": [
+      "Chocolate wrapper",
+      "Embossed bauble",
+      "Cracker crown",
+      "Gift ribbon"
+    ],
+    "correct": 1,
+    "picture": 1
+  },
+  {
+    "round": "What the Elf Is That?",
+    "text": "Identify this extreme festive close-up.",
+    "options": [
+      "Santa hat seam",
+      "Candy cane",
+      "Bakers twine",
+      "Christmas stocking"
+    ],
+    "correct": 2,
+    "picture": 2
+  },
+  {
+    "round": "What the Elf Is That?",
+    "text": "Identify this extreme festive close-up.",
+    "options": [
+      "Mince pie crust",
+      "Turkey skin",
+      "Gingerbread",
+      "Fruitcake"
+    ],
+    "correct": 3,
+    "picture": 3
+  },
+  {
+    "round": "What the Elf Is That?",
+    "text": "Identify this extreme festive close-up.",
+    "options": [
+      "Roast chestnut",
+      "Frosted pine cone",
+      "Chocolate flakes",
+      "Christmas pudding"
+    ],
+    "correct": 1,
+    "picture": 4
+  },
+  {
+    "round": "Terribly Explained Movies",
+    "text": "Two burglars are defeated by a child repeatedly failed by his parents.",
+    "options": [
+      "Goonies",
+      "Home Alone",
+      "Dennis the Menace",
+      "Richie Rich"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Terribly Explained Movies",
+    "text": "Billionaire spends evenings punching people dressed as a mammal.",
+    "options": [
+      "Iron Man",
+      "Batman",
+      "Black Panther",
+      "Spider-Man"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Terribly Explained Movies",
+    "text": "Man takes over global logistics company after CEO falls off roof.",
+    "options": [
+      "Elf",
+      "The Santa Clause",
+      "Arthur Christmas",
+      "Klaus"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Terribly Explained Movies",
+    "text": "Woman throws priceless jewellery into ocean after recounting holiday romance.",
+    "options": [
+      "Notebook",
+      "Holiday",
+      "Titanic",
+      "Pearl Harbor"
+    ],
+    "correct": 2
+  },
+  {
+    "round": "Terribly Explained Movies",
+    "text": "Child boards mysterious train in middle of night and gets hot chocolate.",
+    "options": [
+      "Polar Express",
+      "Christmas Carol",
+      "Snowman",
+      "Klaus"
+    ],
+    "correct": 0
+  },
+  {
+    "round": "Terribly Explained Movies",
+    "text": "Adults ignore safety regulations at expensive animal attraction.",
+    "options": [
+      "Jumanji",
+      "King Kong",
+      "Jurassic Park",
+      "Godzilla"
+    ],
+    "correct": 2
+  },
+  {
+    "round": "Terribly Explained Movies",
+    "text": "Green introvert commits an entire town\u2019s worth of burglary.",
+    "options": [
+      "Shrek",
+      "The Grinch",
+      "Hulk",
+      "Megamind"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Terribly Explained Movies",
+    "text": "Nine companions take a long walking holiday to dispose of jewellery.",
+    "options": [
+      "Hobbit",
+      "Fellowship of the Ring",
+      "Indiana Jones",
+      "Pirates of the Caribbean"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Terribly Explained Movies",
+    "text": "Oversized employee disrupts a New York department store.",
+    "options": [
+      "Elf",
+      "Big",
+      "Jingle All the Way",
+      "Bad Santa"
+    ],
+    "correct": 0
+  },
+  {
+    "round": "Terribly Explained Movies",
+    "text": "Office Christmas party causes extensive damage to commercial real estate.",
+    "options": [
+      "Lethal Weapon",
+      "Mission Impossible",
+      "Die Hard",
+      "Taken"
+    ],
+    "correct": 2
+  },
+  {
+    "round": "Ridiculous but True",
+    "text": "Which animal produces cube-shaped poo?",
+    "options": [
+      "Koala",
+      "Wombat",
+      "Capybara",
+      "Sloth"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Ridiculous but True",
+    "text": "National animal of Scotland?",
+    "options": [
+      "Highland cow",
+      "Golden eagle",
+      "Unicorn",
+      "Loch Ness Monster"
+    ],
+    "correct": 2
+  },
+  {
+    "round": "Ridiculous but True",
+    "text": "Which existed before trees?",
+    "options": [
+      "Dinosaurs",
+      "Bees",
+      "Sharks",
+      "Butterflies"
+    ],
+    "correct": 2
+  },
+  {
+    "round": "Ridiculous but True",
+    "text": "Michel Lotito famously ate which object over two years?",
+    "options": [
+      "Shed",
+      "Small aeroplane",
+      "Washing machine",
+      "Bus"
+    ],
+    "correct": 1
+  },
+  {
+    "round": "Ridiculous but True",
+    "text": "How many hearts does an octopus have?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "correct": 2
+  },
+  {
+    "round": "Naughty List Awards",
+    "text": "Who is most likely to accidentally reveal a Secret Santa identity?",
+    "options": [],
+    "correct": null
+  },
+  {
+    "round": "Naughty List Awards",
+    "text": "Who is most likely to regift last year\u2019s present?",
+    "options": [],
+    "correct": null
+  },
+  {
+    "round": "Naughty List Awards",
+    "text": "Who is most likely to get fired from Santa\u2019s workshop?",
+    "options": [],
+    "correct": null
+  },
+  {
+    "round": "Naughty List Awards",
+    "text": "Who is most likely to burn Christmas dinner and blame the oven?",
+    "options": [],
+    "correct": null
+  },
+  {
+    "round": "Naughty List Awards",
+    "text": "Who is most likely to check emails on Christmas Day?",
+    "options": [],
+    "correct": null
+  },
+  {
+    "round": "Naughty List Awards",
+    "text": "Who is most likely to spend \u00a33.50 on a \u00a320 Secret Santa?",
+    "options": [],
+    "correct": null
+  },
+  {
+    "round": "Naughty List Awards",
+    "text": "Who is most likely to hog the Christmas karaoke microphone?",
+    "options": [],
+    "correct": null
+  },
+  {
+    "round": "Naughty List Awards",
+    "text": "Who is most likely to introduce a governance spreadsheet to Santa\u2019s workshop?",
+    "options": [],
+    "correct": null
+  },
+  {
+    "round": "Naughty List Awards",
+    "text": "Who is most likely to start shopping at 4pm on Christmas Eve?",
+    "options": [],
+    "correct": null
+  },
+  {
+    "round": "Naughty List Awards",
+    "text": "Who is most likely to win the lottery and disappear from Teams forever?",
+    "options": [],
+    "correct": null
+  }
+]
